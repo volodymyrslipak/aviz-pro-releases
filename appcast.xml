@@ -6,6 +6,21 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.8</title>
+      <pubDate>Mon, 30 Nov 2026 14:52:50 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.8</h2>
+<ul>
+<li>One shape system across the app: buttons, fields, menus and segments are capsules, icon buttons are circles.</li>
+<li>Real tabs where a tab switches the whole view: shader language (GLSL, Metal, ISF, Shadertoy) and Recipes / Shaders &amp; Macros.</li>
+<li>Pick several codecs, formats or scenes in Export with light keys — no more coloured dots.</li>
+<li>No AVIZ cyan anywhere: actions are a light key, the highs in the audio lane are silver, and the app icon is a silver console plate.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.8/AVIZ-PRO-1.0.8.dmg" sparkle:edSignature="t8cLOlU9qlns8WZH36Hnn82J1VLfP56dushtT4lNnu3K4KgDzCIYdwzE9YM8RZffFJpjKgtr+K71CvRygOf0Dg==" length="25254076" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AVIZ PRO 1.0.7</title>
       <pubDate>Mon, 30 Nov 2026 05:27:11 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
