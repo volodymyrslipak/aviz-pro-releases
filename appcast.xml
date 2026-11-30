@@ -6,6 +6,20 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.7</title>
+      <pubDate>Mon, 30 Nov 2026 05:27:11 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.7</h2>
+<ul>
+<li>A new look in the tones of pro tools: near-black graphite panels, embossed monochrome buttons, and a light key for whatever is switched on.</li>
+<li>Liquid Glass on the toolbar button groups (macOS 26 and later); everything else stays solid.</li>
+<li>Knobs get a glass cap. Audio data keeps its colours: bass amber, highs cyan, modulation green.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.7/AVIZ-PRO-1.0.7.dmg" sparkle:edSignature="42/m2mnz4g8/00bZdd5v2kH94dra7BInsR47xfwcNa6g5Ofb/tbZlTVSYjsx4ZCkf4L/cShlAxGhOfUjHn4iAg==" length="25197458" type="application/octet-stream"/>
+    </item>
+    <item>
           <title>AVIZ PRO 1.0.6</title>
           <pubDate>Mon, 23 Nov 2026 19:27:37 +0000</pubDate>
           <sparkle:version>23</sparkle:version>
