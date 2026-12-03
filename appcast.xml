@@ -6,6 +6,20 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.9</title>
+      <pubDate>Thu, 03 Dec 2026 17:26:33 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.9</h2>
+<ul>
+<li>New node: 3D object. Drop a GLB or glTF model on the map and it moves to the music: tentacles and tails bend and curl, the whole model wobbles like jelly, breathes and kicks on the beat.</li>
+<li>Lacquered skin with soft translucency, the model's own textures, a soft shadow on the floor and smooth edges.</li>
+<li>New template: 3D object to music. Add your model and play a track.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.9/AVIZ-PRO-1.0.9.dmg" sparkle:edSignature="knWB1gLIQEzDDcU6AFhNcj2VeDNlMCSzfb39/s+xxZ+Z8fZyIe8Ro7vcoo1z8yxmlKaLaUFlxQt9ce381XV1BA==" length="25349812" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AVIZ PRO 1.0.8</title>
       <pubDate>Mon, 30 Nov 2026 14:52:50 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
