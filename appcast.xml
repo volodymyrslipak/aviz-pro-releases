@@ -6,6 +6,21 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.11</title>
+      <pubDate>Fri, 04 Dec 2026 17:25:49 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.11</h2>
+<ul>
+<li>The audio lane fits again: nothing is cut off at the top or bottom, collapsed or expanded, and its edge can be dragged to any height.</li>
+<li>Panels stand apart from the map: a slightly lighter shade and clearer borders between the library, the inspector and the audio lane.</li>
+<li>The tempo VU meter is readable in the light theme: scale, needle and BEAT follow the theme's text colour.</li>
+<li>Settings: all tabs, Ableton Link included, fit in every language — Advanced no longer hides behind the » button.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.11/AVIZ-PRO-1.0.11.dmg" sparkle:edSignature="s6WoEg311o3mi+lCtL/L53n7lRD/VUN6a5cTRi665UjvwucBgcCc4xsilJqP45azVNr3hp/g7cwBKXE1A1jwBQ==" length="25352847" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AVIZ PRO 1.0.10</title>
       <pubDate>Fri, 04 Dec 2026 17:00:22 +0000</pubDate>
       <sparkle:version>27</sparkle:version>
