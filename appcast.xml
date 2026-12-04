@@ -6,6 +6,20 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.10</title>
+      <pubDate>Fri, 04 Dec 2026 17:00:22 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.10</h2>
+<ul>
+<li>The audio lane fits again: nothing is cut off at the top or bottom, collapsed or expanded, and its edge can be dragged to any height.</li>
+<li>On a short lane the tempo zone adapts: the Tap pad shrinks instead of spilling out of the panel.</li>
+<li>Panels stand apart from the map: a slightly lighter shade and clearer borders between the library, the inspector and the audio lane.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.10/AVIZ-PRO-1.0.10.dmg" sparkle:edSignature="4p3X5aG+zlHeflpuzzfRg/PT/IRl7UlMX/9JUMoLzGq1c+XTr0nDJgrwCjfdU9rr9DTh+Mq3vhur3Zl4EHLIBw==" length="25354053" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AVIZ PRO 1.0.9</title>
       <pubDate>Thu, 03 Dec 2026 17:26:33 +0000</pubDate>
       <sparkle:version>26</sparkle:version>
