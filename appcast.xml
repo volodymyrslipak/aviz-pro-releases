@@ -6,6 +6,19 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.13</title>
+      <pubDate>Thu, 24 Dec 2026 00:16:47 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.13</h2>
+<ul>
+<li>Knobs bound to music move smoothly: the live arc follows every beat instead of jumping twice a second.</li>
+<li>Tagged blocks and Zebra in blocks: the default words now come from music and light, such as BASS-DROP, SIDECHAIN and STROBE. Projects you have already saved keep their words.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.13/AVIZ-PRO-1.0.13.dmg" sparkle:edSignature="sXoeAo2zwn7jxr238d/Ntn5/19jPQ0I5w82WNRrqrc8zAMVgnVVmrM2fdqrXbAw67ZV1zI1szcG9YT7lmq4UCw==" length="25362169" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AVIZ PRO 1.0.12</title>
       <pubDate>Fri, 04 Dec 2026 18:06:15 +0000</pubDate>
       <sparkle:version>29</sparkle:version>
