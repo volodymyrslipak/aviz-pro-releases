@@ -6,6 +6,19 @@
     <description>AVIZ PRO for Mac — updates for the version downloaded from aviz.studio.</description>
     <language>en</language>
     <item>
+      <title>AVIZ PRO 1.0.14</title>
+      <pubDate>Thu, 24 Dec 2026 05:33:48 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>AVIZ PRO 1.0.14</h2>
+<ul>
+<li>Project windows open without freezing: panels appear one after another while the app keeps responding, in the first window and in every next one.</li>
+<li>Adding a track no longer blocks the window. If you press Play or seek before the audio is ready, AVIZ PRO remembers it and starts as soon as it can.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/volodymyrslipak/aviz-pro-releases/releases/download/pro-v1.0.14/AVIZ-PRO-1.0.14.dmg" sparkle:edSignature="+pmkvbKGt50v+fY99iriiAW/8uozRkgkBfeHtX0GM7MCmV47e4OyWiOEuj7FkXtMuK/7AOvsNWxe7ekGddYsAQ==" length="25376344" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AVIZ PRO 1.0.13</title>
       <pubDate>Thu, 24 Dec 2026 00:16:47 +0000</pubDate>
       <sparkle:version>30</sparkle:version>
